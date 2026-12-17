@@ -6,3 +6,6 @@ __pycache__/
 .ruff_cache/
 *.egg-info/
 .fastembed_cache/
+ARCHITECTURE.md
+ROADMAP.md
+PROJECT_STATE.md

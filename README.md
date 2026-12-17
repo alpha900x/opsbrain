@@ -20,6 +20,16 @@ Built for a fictional company (Northstar Logistics) as a local portfolio project
   `DEPRECATED` in the title, are never indexed.
 - **Reads scanned PDFs** using OCR (Tesseract) when a page has no real text.
 
+## Demo
+
+**A grounded answer, with a source link:**
+
+![Bot answering a freight claim question with a cited source](docs/answer.png)
+
+**A guardrail refusal when the documents don't contain the answer:**
+
+![Bot refusing to answer a question outside the documents](docs/guardrail.png)
+
 ## How it works, in simple language
 
 1. **Sync (learning your documents).** The bot lists the files in the Drive folder, reads each one, cuts the text into

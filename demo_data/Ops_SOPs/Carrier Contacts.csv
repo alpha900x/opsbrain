@@ -1,0 +1,4 @@
+carrier,claims_email,claims_phone,claim_window_days
+Redline Freight,claims@redline.example,555-0142,270
+Summit Carriers,claims@summit.example,555-0177,270
+Harbor Line,claims@harborline.example,555-0119,180

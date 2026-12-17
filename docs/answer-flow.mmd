@@ -1,0 +1,8 @@
+flowchart TB
+    Q["1. Embed the question"] --> H["2. Hybrid search<br/>vector + keyword, merged (RRF)"]
+    H --> G{"3. Similarity<br/>high enough?"}
+    G -- "no" --> R["Refuse: no verified SOP"]
+    G -- "yes" --> LLM["4. Groq LLM answers only<br/>from the retrieved chunks"]
+    LLM --> V{"5. Answerable and<br/>citations valid?"}
+    V -- "no" --> R
+    V -- "yes" --> A["Answer with link, section<br/>and last-modified date"]

@@ -1,0 +1,30 @@
+# Sprint 0: database only. The app service is added in Sprint 19.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: opsbrain
+      POSTGRES_PASSWORD: opsbrain
+      POSTGRES_DB: opsbrain
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U opsbrain -d opsbrain"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build: .
+    env_file: .env
+    environment:
+      # inside Compose the database host is the service name, not localhost
+      DATABASE_URL: postgresql+psycopg://opsbrain:opsbrain@db:5432/opsbrain
+    depends_on:
+      - db
+    restart: unless-stopped
+
+volumes:
+  pgdata:

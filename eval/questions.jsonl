@@ -1,0 +1,22 @@
+{"question": "How do I file a freight claim?", "answerable": true, "expected_doc": "Freight Claims SOP"}
+{"question": "What is the deadline to file a freight claim?", "answerable": true, "expected_doc": "Freight Claims SOP"}
+{"question": "What is form FC-104 used for?", "answerable": true, "expected_doc": "Freight Claims SOP"}
+{"question": "Who has to approve a freight claim over $10,000?", "answerable": true, "expected_doc": "Freight Claims SOP"}
+{"question": "How soon must I call dispatch after an accident?", "answerable": true, "expected_doc": "Driver Safety Incident Reporting"}
+{"question": "Which form do I fill out after a safety incident?", "answerable": true, "expected_doc": "Driver Safety Incident Reporting"}
+{"question": "How long after an accident must alcohol testing be completed?", "answerable": true, "expected_doc": "Driver Safety Incident Reporting"}
+{"question": "What should I do first if a driver is injured?", "answerable": true, "expected_doc": "Driver Safety Incident Reporting"}
+{"question": "What should I check before opening a trailer at the dock?", "answerable": true, "expected_doc": "Dock Receiving Procedure"}
+{"question": "What is the highest temperature at which I can accept chilled goods?", "answerable": true, "expected_doc": "Dock Receiving Procedure"}
+{"question": "What time is the cutoff for receiving inbound loads?", "answerable": true, "expected_doc": "Dock Receiving Procedure"}
+{"question": "How many PTO days does an Ops Coordinator get?", "answerable": true, "expected_doc": "PTO Policy"}
+{"question": "How many PTO days do dock associates get?", "answerable": true, "expected_doc": "PTO Policy"}
+{"question": "What is the claims email for Redline Freight?", "answerable": true, "expected_doc": "Carrier Contacts"}
+{"question": "What are the salary bands for managers?", "answerable": false}
+{"question": "How do I reset my VPN password?", "answerable": false}
+{"question": "What is the fuel surcharge rate for next quarter?", "answerable": false}
+{"question": "What is the remote work policy for employees abroad?", "answerable": false}
+{"question": "Who won the football World Cup in 2022?", "answerable": false}
+{"question": "What is the parental leave policy?", "answerable": false}
+{"question": "How do I order new safety vests?", "answerable": false}
+{"question": "What is the policy on drone deliveries?", "answerable": false}

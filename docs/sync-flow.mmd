@@ -1,0 +1,5 @@
+flowchart LR
+    S1["1. List Drive files<br/>apply exclusion rules"] --> S2["2. Parse Docs, Sheets, PDFs<br/>(OCR for scans)"]
+    S2 --> S3["3. Split into<br/>~500-token chunks"]
+    S3 --> S4["4. Embed locally<br/>(fastembed)"]
+    S4 --> S5[("5. Save to Postgres<br/>log in sync_runs")]

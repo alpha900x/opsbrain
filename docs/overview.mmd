@@ -1,0 +1,7 @@
+flowchart LR
+    U(["Slack user"]) -- "ask a question" --> BOT["OpsBrain bot<br/>(Python, Socket Mode)"]
+    BOT -- "answer + sources" --> U
+    LEAD(["Ops Lead"]) -- "/sync" --> BOT
+    BOT <--> DB[("PostgreSQL + pgvector<br/>search index")]
+    BOT <--> LLM["Groq LLM<br/>writes the answer"]
+    DRIVE[("Google Drive<br/>Ops_SOPs folder")] -- "read-only" --> BOT

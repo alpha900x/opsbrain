@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opsbrain"
+version = "0.1.0"
+description = "OpsBrain v1: Slack knowledge bot over Google Drive (local portfolio build)"
+requires-python = ">=3.12"
+# Pinned to the versions installed and verified in Sprint 0 (see PROJECT_STATE.md).
+dependencies = [
+  "httpx==0.29.0",
+  "slack_bolt==1.31.1",
+  "SQLAlchemy==2.1.10",
+  "alembic==1.20.1",
+  "psycopg[binary]==3.3.10",
+  "pgvector==0.5.1",
+  "pydantic==2.14.4",
+  "pydantic-settings==2.16.4",
+  "openai==3.69.1",
+  "fastembed==0.10.0",
+  "google-api-python-client==2.204.1",
+  "google-auth==2.63.6",
+  "pypdf==7.4.0",
+  "pypdfium2==5.15.2",
+  "pytesseract==0.3.13",
+  "tiktoken==0.14.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.2.0",
+  "pytest-mock==3.17.0",
+  "respx==0.23.1",
+  "ruff==0.17.7",
+]
+
+[tool.setuptools.packages.find]
+include = ["opsbrain*"]
+
+[tool.setuptools.package-data]
+opsbrain = ["db/migrations/script.py.mako"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# models.py must match ARCHITECTURE s4 literally (TypeVar generics, `str, Enum`).
+ignore = ["UP042", "UP046", "UP047"]
+
+[tool.ruff.lint.per-file-ignores]
+# Long prompt text / user-facing strings / docstrings (PROJECT_STATE O-51).
+"opsbrain/qa/prompts.py" = ["E501"]
+"opsbrain/slack/blocks.py" = ["E501"]
+"eval/run_eval.py" = ["E501"]
+"tests/fakes_slack.py" = ["E501"]
